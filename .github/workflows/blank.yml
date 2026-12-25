@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v5
         with:
           gradle-version: '8.9'
-      - run: unzip -o -q ProScreenRecorder.zip -d src
+      - run: unzip -o -q 3ProScreenRecorder.zip -d src
       - run: gradle -p src/ProScreenRecorder assembleDebug
       - uses: actions/upload-artifact@v6
         with:
